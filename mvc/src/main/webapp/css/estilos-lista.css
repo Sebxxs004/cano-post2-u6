@@ -1,0 +1,55 @@
+body {
+	font-family: Arial, sans-serif;
+	background: #f7f7f7;
+	margin: 0;
+	padding: 20px;
+}
+
+h1 {
+	margin-top: 0;
+}
+
+.usuario {
+	margin: 8px 0 16px 0;
+	color: #333333;
+	font-weight: 600;
+}
+
+.alert-success {
+	border: 1px solid #166534;
+	background: #dcfce7;
+	color: #14532d;
+	padding: 8px;
+	margin: 10px 0;
+}
+
+a {
+	color: #1d4ed8;
+	text-decoration: none;
+}
+
+table {
+	width: 100%;
+	border-collapse: collapse;
+	background: #ffffff;
+	margin-top: 10px;
+}
+
+th,
+td {
+	border: 1px solid #cccccc;
+	padding: 8px;
+	text-align: left;
+}
+
+thead {
+	background: #e5e7eb;
+}
+
+.par {
+	background: #ffffff;
+}
+
+.impar {
+	background: #f9fafb;
+}
